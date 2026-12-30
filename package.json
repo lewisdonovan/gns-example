@@ -10,6 +10,6 @@
   },
   "license": "MIT",
   "dependencies": {
-    "google-news-scraper": "^3.5.1"
+    "google-news-scraper": "^3.5.2"
   }
 }
